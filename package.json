@@ -25,7 +25,7 @@
     "@tauri-apps/api": "2.13.0",
     "@tauri-apps/plugin-dialog": "2.9.0",
     "@tauri-apps/plugin-opener": "2.7.3",
-    "lucide-react": "1.77.0",
+    "lucide-react": "1.91.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
