@@ -30,7 +30,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.11",
     "@tauri-apps/cli": "2.13.1",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
